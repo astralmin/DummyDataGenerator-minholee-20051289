@@ -1,0 +1,7 @@
+.venv/
+.idea/
+.mcp.json
+.claude/
+__pycache__/
+*.pyc
+uv.lock
