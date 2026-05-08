@@ -5,3 +5,6 @@
 __pycache__/
 *.pyc
 uv.lock
+
+# 생성된 출력 파일
+*.json
